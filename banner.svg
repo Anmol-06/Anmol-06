@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-label="Anmol Kumar Gorain — Building with Generative AI and Data">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0a0118"/>
+      <stop offset="35%" stop-color="#1a0533"/>
+      <stop offset="70%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0.55"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="220" fill="url(#bg)"/>
+  <path d="M0,150 C200,110 350,190 600,150 C850,110 1000,185 1200,140 L1200,220 L0,220 Z" fill="url(#wave)"/>
+  <path d="M0,175 C220,135 380,205 620,170 C860,135 1010,200 1200,165 L1200,220 L0,220 Z" fill="#0a0118" opacity="0.65"/>
+  <text x="600" y="96" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="52" font-weight="700" fill="#e0d9ff" letter-spacing="1">Anmol Kumar Gorain</text>
+  <text x="600" y="134" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" font-weight="500" fill="#06b6d4">Building with Generative AI &amp; Data</text>
+</svg>

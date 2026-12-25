@@ -11,7 +11,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0118,25:1a0533,50:a855f7,75:7c3aed,100:06b6d4&height=220&section=header&text=Anmol%20Kumar%20Gorain&fontSize=42&fontColor=e0d9ff&fontAlignY=35&desc=Building%20with%20Generative%20AI%20%26%20Data&descAlignY=55&descColor=06b6d4&animation=twinkling" width="100%" alt="Header Banner"/>
+<img src="https://raw.githubusercontent.com/Anmol-06/Anmol-06/main/banner.svg" width="100%" alt="Header Banner: Anmol Kumar Gorain — Building with Generative AI and Data"/>
 
 <br/>
 
@@ -376,6 +376,6 @@ Currently:
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,25:7c3aed,50:a855f7,75:1a0533,100:0a0118&height=120&section=footer&animation=twinkling" width="100%" alt="Footer Banner"/>
+<img src="https://raw.githubusercontent.com/Anmol-06/Anmol-06/main/footer-wave.svg" width="100%" alt="Footer Banner"/>
 
 </div>
