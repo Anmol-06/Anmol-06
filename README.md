@@ -2,6 +2,7 @@
 <!-- ║  ANMOL KUMAR GORAIN — GitHub Profile README                         ║ -->
 <!-- ║  Design: Cyberpunk / Neon Terminal                                   ║ -->
 <!-- ║  Palette: #0a0118 · #a855f7 · #06b6d4 · #e0d9ff · #8b83a8          ║ -->
+<!-- ║  Last updated: 2026-12-25                                            ║ -->
 <!-- ╚══════════════════════════════════════════════════════════════════════╝ -->
 
 <!-- ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ -->
@@ -10,18 +11,24 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0118,25:1a0533,50:a855f7,75:7c3aed,100:06b6d4&height=220&section=header&text=Anmol%20Kumar%20Gorain&fontSize=42&fontColor=e0d9ff&fontAlignY=35&desc=Building%20Intelligent%20Systems&descAlignY=55&descColor=06b6d4&animation=twinkling" width="100%" alt="Header Banner"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a0118,25:1a0533,50:a855f7,75:7c3aed,100:06b6d4&height=220&section=header&text=Anmol%20Kumar%20Gorain&fontSize=42&fontColor=e0d9ff&fontAlignY=35&desc=Building%20with%20Generative%20AI%20%26%20Data&descAlignY=55&descColor=06b6d4&animation=twinkling" width="100%" alt="Header Banner"/>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=750&lines=%F0%9F%94%A7+AI+%2F+GenAI+Application+Developer;%F0%9F%8E%93+B.Tech+CSE+%40+BIT+Sindri+%E2%80%94+Class+of+2028;%F0%9F%A7%A0+Generative+AI+%26+Prompt+Engineering;%E2%9A%A1+Agentic+AI+Workflows+%26+LLM+APIs;%F0%9F%9B%A0%EF%B8%8F+Cloud+Deployment+%28AWS%2C+Docker%29)](https://github.com/Anmol-06)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&multiline=false&repeat=true&width=750&lines=AI+%2F+ML+Engineer+in+training;%F0%9F%8E%93+B.Tech+CSE+%40+BIT+Sindri+%E2%80%94+Class+of+2028;LangGraph+%C2%B7+FastAPI+%C2%B7+React+%C2%B7+PostgreSQL;pandas+%C2%B7+NumPy+%C2%B7+Matplotlib+%E2%80%94+data+analysis;Open+to+AI+%2F+ML+internships+%E2%80%94+available+immediately)](https://github.com/Anmol-06)
 
 <br/>
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1a0533?style=for-the-badge&logo=linkedin&logoColor=06b6d4)](https://www.linkedin.com/in/anmol-kumar-gorain/)
-[![Gmail](https://img.shields.io/badge/Gmail-1a0533?style=for-the-badge&logo=gmail&logoColor=a855f7)](mailto:anmolkumargorain06@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-1a0533?style=for-the-badge&logo=leetcode&logoColor=06b6d4)](https://leetcode.com/u/Anmol-06/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1a0533?style=for-the-badge&logo=googlechrome&logoColor=a855f7)](https://anmol-06.github.io/)
+[![Kaggle](https://img.shields.io/badge/Kaggle-1a0533?style=for-the-badge&logo=kaggle&logoColor=06b6d4)](https://www.kaggle.com/anmolkumargorain)
+[![Unstop](https://img.shields.io/badge/Unstop-1a0533?style=for-the-badge&logo=target&logoColor=a855f7)](https://unstop.com/u/anmolgor49252)
+[![Gmail](https://img.shields.io/badge/Gmail-1a0533?style=for-the-badge&logo=gmail&logoColor=06b6d4)](mailto:anmolkumargorain06@gmail.com)
+
+<br/>
+
+[![Resume](https://img.shields.io/badge/Resume_PDF-1a0533?style=for-the-badge&logo=adobeacrobatreader&logoColor=06b6d4)](https://anmol-06.github.io/assets/Anmol_Kumar_Gorain_Resume.pdf)
+[![CV](https://img.shields.io/badge/CV_PDF-1a0533?style=for-the-badge&logo=adobeacrobatreader&logoColor=a855f7)](https://anmol-06.github.io/assets/Anmol_Kumar_Gorain_CV.pdf)
 
 </div>
 
@@ -37,15 +44,16 @@
 <summary>📋 <b>Copy plain-text bio</b></summary>
 
 ```text
-Name:       Anmol Kumar Gorain
-Role:       AI/Gen AI Application Developer
-Education:  B.Tech CSE, BIT Sindri (Class of 2028)
-Location:   Bokaro Steel City, Jharkhand, India 🇮🇳
+Name:        Anmol Kumar Gorain
+Role:        AI / ML engineer in training
+Education:   B.Tech CSE, BIT Sindri, Dhanbad (Class of 2028)
+Location:    Bokaro Steel City, Jharkhand, India
+Status:      Open to AI / ML internships, available immediately
 
-Currently focused on:
-  🧠 Computer Vision & Deep Learning
-  ⚡ Generative AI and applied ML architectures
-  🛠️ Building intelligent, automated full-stack systems
+Currently:
+  LLM applications        LangGraph agent pipelines, FastAPI, React, PostgreSQL
+  Data analysis           pandas, NumPy, Matplotlib, Seaborn, pytest
+  Deployment              Docker, AWS Elastic Beanstalk, Linux
 ```
 
 </details>
@@ -60,7 +68,7 @@ Currently focused on:
 
 <div align="center">
   <i>
-  I'm Anmol — a Computer Science undergraduate at <b>BIT Sindri</b>, building applied AI and automation systems — from voice assistants to adaptive learning platforms. Skilled in <b>prompt engineering</b> and <b>agentic AI workflows</b>, and currently deepening my machine learning fundamentals.
+  I'm Anmol, a third-year Computer Science undergraduate at <b>BIT Sindri</b>, building LLM applications and the data analysis behind them. My work spans agentic pipelines with human-in-the-loop review, FastAPI backends, React interfaces and pandas studies on real marketplace data. I interned with <b>IBM SkillsBuild</b> (with AICTE and CSRBOX) in summer 2026 on generative AI and cloud computing.
   </i>
 </div>
 
@@ -76,23 +84,22 @@ Currently focused on:
 
 **🐍 Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,c,cpp,js,ts,bash&theme=dark" height="40" alt="Languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,c,js,ts,html,css&theme=dark" height="40" alt="Languages"/>
 
 **🎨 Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,vite&theme=dark" height="40" alt="Frontend"/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" height="40" alt="Frontend"/>
 
 **⚙️ Backend**
 
-<img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,express,nginx&theme=dark" height="40" alt="Backend"/>
+<img src="https://skillicons.dev/icons?i=fastapi,flask,postgres,sqlite&theme=dark" height="40" alt="Backend and databases"/>
 
-**🧠 AI · ML**
+**🤖 LLM · Data**
 
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" height="40" alt="AI and ML"/>
+<img src="https://skillicons.dev/icons?i=sklearn&theme=dark" height="40" alt="scikit-learn"/>
 
-**🗄️ Databases**
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite,redis&theme=dark" height="40" alt="Databases"/>
+`LangGraph` · `Gemini API` · `Groq LPU` · `prompt engineering` · `agentic workflows` · `human-in-the-loop`
+`pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `adjustText` · `pytest`
 
 **☁️ DevOps · Infra**
 
@@ -114,25 +121,28 @@ Currently focused on:
 
 <br/>
 
-### 🤖 DEVASTER
-*AI RMM System & Telegram Remote Console*  
-⭐ **Favorite Project**
+### 🏥 AICMS
+*AI Pharmaceutical Complaint Management*  
+⭐ **Newest flagship**
 
-- 🖥️ **Hardware Telemetry**: Real-time CPU/GPU thermals, RAM, disk I/O, battery & network stats.
-- 🔐 **OS Persistence**: Secure 6-digit device pairing with `systemd` / `launchd` daemon integration.
-- 🧠 **AI Remote Shell**: Gemini & Groq APIs translate raw hardware metrics into natural language & execute chat commands.
-
-<br/>
-
-[![Python](https://img.shields.io/badge/Python-1a0533?style=flat-square&logo=python&logoColor=a855f7)](#)
-[![Gemini](https://img.shields.io/badge/Gemini_API-1a0533?style=flat-square&logo=googlegemini&logoColor=06b6d4)](#)
-[![Groq](https://img.shields.io/badge/Groq_API-1a0533?style=flat-square&logo=fastapi&logoColor=a855f7)](#)
-[![Telegram](https://img.shields.io/badge/Telegram_Bot_API-1a0533?style=flat-square&logo=telegram&logoColor=06b6d4)](#)
-[![Shell](https://img.shields.io/badge/Shell-1a0533?style=flat-square&logo=gnubash&logoColor=a855f7)](#)
+- 🧪 **GMP complaint triage**: 13 standard fields in 4 sections; intake and priority for a pharmaceutical quality system.
+- 🔗 **4-node LangGraph pipeline**: `extract_fields → validate_normalize → risk_assessment → build_result`, with strict null safety and no invented values.
+- 🛡️ **Human-in-the-loop by design**: AI edits stay advisory behind an allowlist and write isolation until a human signs off (FDA 21 CFR Part 11).
+- 📄 **Document intake**: in-memory parsing of PDF, DOCX, TXT and EML up to 10 MB.
+- ✅ **35 automated tests at 100% coverage**.
 
 <br/>
 
-[![View Repository](https://img.shields.io/badge/View_Repository_%E2%86%92-1a0533?style=for-the-badge&logo=github&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/Devaster---Device-Master)
+[![React](https://img.shields.io/badge/React_19-1a0533?style=flat-square&logo=react&logoColor=06b6d4)](#)
+[![TypeScript](https://img.shields.io/badge/TypeScript-1a0533?style=flat-square&logo=typescript&logoColor=a855f7)](#)
+[![FastAPI](https://img.shields.io/badge/FastAPI-1a0533?style=flat-square&logo=fastapi&logoColor=06b6d4)](#)
+[![LangGraph](https://img.shields.io/badge/LangGraph-1a0533?style=flat-square&logo=chainlink&logoColor=a855f7)](#)
+[![Groq](https://img.shields.io/badge/Groq_LPU-1a0533?style=flat-square&logo=lightning&logoColor=06b6d4)](#)
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1a0533?style=flat-square&logo=postgresql&logoColor=a855f7)](#)
+
+<br/>
+
+[![View Repository](https://img.shields.io/badge/View_Repository_%E2%86%92-1a0533?style=for-the-badge&logo=github&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/AICMS-Complain-Management-System)
 
 </td>
 <td width="50%" valign="top">
@@ -141,23 +151,22 @@ Currently focused on:
 
 ### 🎓 TUTORX
 *AI EdTech App & Adaptive Learning Platform*  
-⭐ **Favorite Project**
+*IBM SkillsBuild capstone*
 
-- 🌳 **Syllabus Decomposition**: Gemini decomposes complex topics into structured unit → subtopic learning trees.
-- 📚 **Rich Content Stream**: Real-time SSE streaming of LaTeX equations, Mermaid diagrams, quizzes & mnemonics.
-- 🎭 **Adaptive Personas**: Re-voices content into Gen-Z, ELI5, Exam-focused, or Standard teaching styles.
+- 🌳 **Syllabus decomposition**: Gemini turns a syllabus into unit → topic → subtopic learning trees.
+- 📚 **Rich lessons**: LaTeX equations, Mermaid diagrams, quizzes, mnemonics, comparison tables.
+- 🎭 **4 learning personas**: Standard Textbook, Gen Z, ELI5, Exam-focused, re-voiced in real time.
+- ⚡ **Streaming + auth**: SSE streaming, JWT + Google OAuth 2.0, Docker, deployed on AWS Elastic Beanstalk.
 
 <br/>
 
 [![React](https://img.shields.io/badge/React-1a0533?style=flat-square&logo=react&logoColor=06b6d4)](#)
 [![Vite](https://img.shields.io/badge/Vite-1a0533?style=flat-square&logo=vite&logoColor=a855f7)](#)
-[![Tailwind](https://img.shields.io/badge/Tailwind-1a0533?style=flat-square&logo=tailwindcss&logoColor=06b6d4)](#)
 [![FastAPI](https://img.shields.io/badge/FastAPI-1a0533?style=flat-square&logo=fastapi&logoColor=06b6d4)](#)
-[![Python](https://img.shields.io/badge/Python-1a0533?style=flat-square&logo=python&logoColor=a855f7)](#)
-[![Gemini](https://img.shields.io/badge/Gemini_API-1a0533?style=flat-square&logo=googlegemini&logoColor=06b6d4)](#)
-[![SQLite](https://img.shields.io/badge/SQLite-1a0533?style=flat-square&logo=sqlite&logoColor=a855f7)](#)
-[![Docker](https://img.shields.io/badge/Docker-1a0533?style=flat-square&logo=docker&logoColor=06b6d4)](#)
-[![AWS](https://img.shields.io/badge/AWS_EB-1a0533?style=flat-square&logo=amazonaws&logoColor=a855f7)](#)
+[![Gemini](https://img.shields.io/badge/Gemini_API-1a0533?style=flat-square&logo=googlegemini&logoColor=a855f7)](#)
+[![SQLite](https://img.shields.io/badge/SQLite-1a0533?style=flat-square&logo=sqlite&logoColor=06b6d4)](#)
+[![Docker](https://img.shields.io/badge/Docker-1a0533?style=flat-square&logo=docker&logoColor=a855f7)](#)
+[![AWS](https://img.shields.io/badge/AWS_EB-1a0533?style=flat-square&logo=amazonaws&logoColor=06b6d4)](#)
 
 <br/>
 
@@ -170,21 +179,26 @@ Currently focused on:
 
 <br/>
 
-### 🔗 LINK SHORTENER
-*Full-Stack URL Shortener Web Application*
+### 📊 OLIST ANALYSIS
+*Delivery Performance & Customer Review Analysis*
 
-- ⚡ **Optimized Short-Codes**: Clean custom short-code generation with fast backend routing logic.
-- 📊 **Trackable & Production-Ready**: Lightweight frontend paired with solid Python backend routing, live on Railway.
+- 🚚 **95,809 delivered orders**: 54.1% of late deliveries drew a negative review against 9.2% when on time, a 1.73-point gap.
+- 🧗 **Damage cliff at 4 days late**: 19.1% negative (1 to 3 days) → 61.3% (4 to 7 days) → 78.8% (14+ days).
+- 🗺️ **Where the problem lives**: state late rate tracks review score at r = -0.88; product category at only r = -0.11.
+- 🧱 **Reusable pipeline**: `OlistAnalyzer` class, pytest suite, metrics.json, 14 charts, 18-page PDF report.
 
 <br/>
 
 [![Python](https://img.shields.io/badge/Python-1a0533?style=flat-square&logo=python&logoColor=a855f7)](#)
-[![HTML5](https://img.shields.io/badge/HTML/CSS/JS-1a0533?style=flat-square&logo=html5&logoColor=06b6d4)](#)
-[![Railway](https://img.shields.io/badge/Railway-1a0533?style=flat-square&logo=railway&logoColor=a855f7)](#)
+[![pandas](https://img.shields.io/badge/pandas-1a0533?style=flat-square&logo=pandas&logoColor=06b6d4)](#)
+[![NumPy](https://img.shields.io/badge/NumPy-1a0533?style=flat-square&logo=numpy&logoColor=a855f7)](#)
+[![Matplotlib](https://img.shields.io/badge/Matplotlib-1a0533?style=flat-square&logo=matplotlib&logoColor=06b6d4)](#)
+[![pytest](https://img.shields.io/badge/pytest-1a0533?style=flat-square&logo=pytest&logoColor=a855f7)](#)
 
 <br/>
 
-[![View Repository](https://img.shields.io/badge/View_Repository_%E2%86%92-1a0533?style=for-the-badge&logo=github&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/linkshortner)
+[![View Repository](https://img.shields.io/badge/View_Repository_%E2%86%92-1a0533?style=for-the-badge&logo=github&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/Olist-Data-Analysis)
+[![Read Report](https://img.shields.io/badge/18_Page_Report_%E2%86%92-1a0533?style=for-the-badge&logo=adobeacrobatreader&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/Olist-Data-Analysis/blob/main/reports/Olist_Delivery_and_Review_Analysis_Report.pdf)
 
 </td>
 <td width="50%" valign="top">
@@ -192,22 +206,20 @@ Currently focused on:
 <br/>
 
 ### 🧠 HYPERION
-*Voice AI Assistant & Desktop Automation*
-⭐ **Favorite Project**
+*Real-Time Voice AI Assistant & Desktop Automation*
 
-- 🎙️ **Real-Time Voice AI**: Gemini Live-powered natural voice conversations.
-- 🧠 **Persistent AI Memory**: Remembers context, preferences, and past interactions.
-- 🌐 **Autonomous Browser Control**: Autonomous web navigation and task execution via Playwright.
-- 👁️ **Multimodal Awareness**: Screen and webcam awareness for contextual interaction.
-- 🔐 **Secure Agentic Actions**: Confirmation gates for sensitive agentic operations.
+- 🎙️ **Gemini Live audio**: bidirectional voice over the Gemini Live WebSocket API.
+- 👂 **Local wake word**: offline ONNX detection ("Hey Hyperion") with openWakeWord.
+- 👤 **Speaker verification**: SpeechBrain ECAPA-TDNN gates high-privilege commands.
+- 🔐 **Supervised gate**: fail-closed confirmation for risky actions, AES-256-CBC dashboard, Google Workspace / GitHub / Render controllers.
 
 <br/>
 
 [![Python](https://img.shields.io/badge/Python-1a0533?style=flat-square&logo=python&logoColor=a855f7)](#)
-[![React](https://img.shields.io/badge/React-1a0533?style=flat-square&logo=react&logoColor=06b6d4)](#)
+[![Gemini](https://img.shields.io/badge/Gemini_Live-1a0533?style=flat-square&logo=googlegemini&logoColor=06b6d4)](#)
 [![FastAPI](https://img.shields.io/badge/FastAPI-1a0533?style=flat-square&logo=fastapi&logoColor=06b6d4)](#)
-[![Gemini](https://img.shields.io/badge/Gemini_API-1a0533?style=flat-square&logo=googlegemini&logoColor=06b6d4)](#)
-[![SQLite](https://img.shields.io/badge/SQLite-1a0533?style=flat-square&logo=sqlite&logoColor=a855f7)](#)
+[![SpeechBrain](https://img.shields.io/badge/SpeechBrain-1a0533?style=flat-square&logo=pytorch&logoColor=a855f7)](#)
+[![Playwright](https://img.shields.io/badge/Playwright-1a0533?style=flat-square&logo=playwright&logoColor=06b6d4)](#)
 
 <br/>
 
@@ -224,7 +236,12 @@ Currently focused on:
 
 | Project | Description | Stack |
 |---|---|---|
-| *(coming soon)* | — | — |
+| [**Devaster**](https://github.com/Anmol-06/Devaster---Device-Master) | Telegram-based remote device manager: live CPU, GPU, RAM, disk and battery telemetry, remote process control, AI optimisation advice, 6-digit pairing, systemd / launchd persistence | Python, Telegram Bot API, Gemini, Groq, Shell |
+| [**Adaptive Learning Path Generator**](https://github.com/Anmol-06/Adaptive-learning-path-generator) | Next.js prototype for an interactive LMS with a written product requirements document | Next.js 16, React 19, TypeScript, Supabase |
+| [**NayePankh AI Chatbot**](https://github.com/Anmol-06/NayePankh-AI-Chatbot) | FastAPI chatbot for a student-led NGO: TF-IDF FAQ matching, Gemini open Q&A, SQLite memory, admin dashboard | FastAPI, Gemini, scikit-learn, SQLite |
+| [**LeetCode Practice**](https://github.com/Anmol-06/LeetCode-Practice) | 33 Java solutions: arrays, two pointers, binary search, greedy, strings, hash tables | Java |
+| [**linkshortner**](https://github.com/Anmol-06/linkshortner) | Flask URL shortener with templates and a gunicorn production config | Flask, gunicorn |
+| [**Portfolio site**](https://github.com/Anmol-06/Anmol-06.github.io) | The site behind anmol-06.github.io | HTML, CSS, JavaScript |
 
 </details>
 
@@ -270,42 +287,48 @@ Currently focused on:
 <td width="33%" valign="top">
 
 ### 🎓 Certifications
-**Deep Learning & Algorithms**
+**Courses I have finished**
 
-- 🎓 **Java DSA**  
+- ☁️ **Generative AI & Cloud Computing**  
   [![Completed](https://img.shields.io/badge/Status-Completed-10B981?style=flat-square)](#)  
-  *Udemy Coursework*
-- 🧠 **AI/ML & Deep Learning**  
+  *IBM SkillsBuild × AICTE × CSRBOX · Jun 2026*
+- 📐 **Mathematical Foundations for Machine Learning**  
+  [![Completed](https://img.shields.io/badge/Status-Completed-10B981?style=flat-square)](#)  
+  *NPTEL · 12-week course · Oct 2026 · 58%*
+- 🎓 **Java DSA & LeetCode Exercises**  
+  [![Completed](https://img.shields.io/badge/Status-Completed-10B981?style=flat-square)](#)  
+  *Udemy · Jun 2026*
+- 🧠 **AI/ML/NLP/Deep Learning Bootcamp**  
   [![In Progress](https://img.shields.io/badge/Status-In_Progress-F59E0B?style=flat-square)](#)  
-  *Udemy Bootcamp*
-- 📐 **Math Foundations of ML**  
-  [![NPTEL-In Progress](https://img.shields.io/badge/Status-In_Progress-a855f7?style=flat-square)](#)  
-  *NPTEL Certification*
+  *Udemy (Krish Naik) · in progress*
 
 </td>
 <td width="33%" valign="top">
 
 ### 💼 Internship
-**Industry Experience**
+**Industry experience**
 
-- ☁️ **AI & Cloud Engineering**  
-  [![IBM](https://img.shields.io/badge/Partner-IBM_SkillsBuild-06b6d4?style=flat-square)](#)  
-  *IBM SkillsBuild × BharatCares (AICTE)*
-  
-> Track: Generative AI, Cloud Infrastructure & Automation
+- 🤖 **Generative AI & Cloud Computing Intern**  
+  [![IBM](https://img.shields.io/badge/IBM_SkillsBuild-06b6d4?style=flat-square)](#)  
+  *IBM SkillsBuild × AICTE × CSRBOX*
+- 🗓️ June 2026 to July 2026 · remote · 6 weeks
+- 🏗️ Capstone: **TutorX**, deployed on AWS Elastic Beanstalk
 
 </td>
 <td width="33%" valign="top">
 
 ### 🏁 Competitions
-**Hackathons & Challenges**
+**Hackathons & challenges**
 
 - 🇮🇳 **Smart India Hackathon 2026**  
   [![Participant](https://img.shields.io/badge/SIH-Participant-a855f7?style=flat-square)](#)  
-  *National Hackathon*
-- 🛡️ **Cybersecurity Hackathon - Delhi Police**  
+  *National hackathon*
+- 🛡️ **Cybersecurity Hackathon, Delhi Police**  
   [![Participant](https://img.shields.io/badge/Event-Participant-06b6d4?style=flat-square)](#)  
-  *Security & Systems Challenge*
+  *Security challenge*
+- 🏢 **Aditya Birla Group, Campus Round**  
+  [![Participant](https://img.shields.io/badge/Unstop-Participant-a855f7?style=flat-square)](#)  
+  *Sep 2026*
 
 </td>
 </tr>
@@ -315,9 +338,9 @@ Currently focused on:
 ### 🤝 Community Leadership
 **Rotaract Club of BIT Sindri**
 
-- 🏅 **Sergeant-at-Arms**  
+- 🏅 **Sergeant-at-Arms**, January 2026 to present  
   [![Leadership](https://img.shields.io/badge/Leadership-Sergeant--at--Arms-a855f7?style=flat-square)](#)  
-  *Maintaining order and discipline across 150+ members*
+  *Event logistics and meeting order across a club of 150+ members*
 
 </td>
 </tr>
@@ -331,9 +354,9 @@ Currently focused on:
 
 ## 🎬 Beyond Code
 
-> 🎞️ **Video Editing & Media Creation**
+> 🎞️ **Content strategy and video editing**
 >
-> Outside of systems engineering and machine learning, I edit video on the side. I spent about three months freelancing video editing work for **Uni Discovery**, producing visual content and refining video motion workflows alongside my software projects.
+> From December 2025 to May 2026 I worked part-time and remote with **Uni Discovery Pvt. Ltd.** as a freelance content strategist and video editor: technical scripts, editing and client delivery.
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0533,50:a855f7,100:1a0533&height=2&width=100%" width="100%"/>
 
@@ -347,7 +370,9 @@ Currently focused on:
   <img src="https://komarev.com/ghpvc/?username=Anmol-06&color=a855f7&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views"/>
 </p>
 
-*"Building intelligent systems from first principles — understanding why, not just what."*
+**Open to AI / ML internships · available immediately** · [Portfolio](https://anmol-06.github.io/) · [Resume](https://anmol-06.github.io/assets/Anmol_Kumar_Gorain_Resume.pdf) · [CV](https://anmol-06.github.io/assets/Anmol_Kumar_Gorain_CV.pdf)
+
+*"Build it, measure it, then trust it."*
 
 <br/>
 
