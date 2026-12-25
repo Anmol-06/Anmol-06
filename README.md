@@ -218,7 +218,7 @@ Currently:
 [![Python](https://img.shields.io/badge/Python-1a0533?style=flat-square&logo=python&logoColor=a855f7)](#)
 [![Gemini](https://img.shields.io/badge/Gemini_Live-1a0533?style=flat-square&logo=googlegemini&logoColor=06b6d4)](#)
 [![FastAPI](https://img.shields.io/badge/FastAPI-1a0533?style=flat-square&logo=fastapi&logoColor=06b6d4)](#)
-[![SpeechBrain](https://img.shields.io/badge/SpeechBrain-1a0533?style=flat-square&logo=pytorch&logoColor=a855f7)](#)
+[![SpeechBrain](https://img.shields.io/badge/SpeechBrain-1a0533?style=flat-square&logo=python&logoColor=a855f7)](#)
 [![Playwright](https://img.shields.io/badge/Playwright-1a0533?style=flat-square&logo=playwright&logoColor=06b6d4)](#)
 
 <br/>
