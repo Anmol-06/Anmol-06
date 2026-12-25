@@ -185,7 +185,7 @@ Currently:
 - 🚚 **95,809 delivered orders**: 54.1% of late deliveries drew a negative review against 9.2% when on time, a 1.73-point gap.
 - 🧗 **Damage cliff at 4 days late**: 19.1% negative (1 to 3 days) → 61.3% (4 to 7 days) → 78.8% (14+ days).
 - 🗺️ **Where the problem lives**: state late rate tracks review score at r = -0.88; product category at only r = -0.11.
-- 🧱 **Reusable pipeline**: `OlistAnalyzer` class, pytest suite, metrics.json, 14 charts, 18-page PDF report.
+- 🧱 **Reusable pipeline**: `OlistAnalyzer` class, pytest suite, metrics.json, 14 charts, 16-page PDF report.
 
 <br/>
 
@@ -198,7 +198,7 @@ Currently:
 <br/>
 
 [![View Repository](https://img.shields.io/badge/View_Repository_%E2%86%92-1a0533?style=for-the-badge&logo=github&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/Olist-Data-Analysis)
-[![Read Report](https://img.shields.io/badge/18_Page_Report_%E2%86%92-1a0533?style=for-the-badge&logo=adobeacrobatreader&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/Olist-Data-Analysis/blob/main/reports/Olist_Delivery_and_Review_Analysis_Report.pdf)
+[![Read Report](https://img.shields.io/badge/16_Page_Report_%E2%86%92-1a0533?style=for-the-badge&logo=adobeacrobatreader&logoColor=06b6d4&labelColor=1a0533&color=a855f7)](https://github.com/Anmol-06/Olist-Data-Analysis/blob/main/reports/Olist_Delivery_and_Review_Analysis_Report.pdf)
 
 </td>
 <td width="50%" valign="top">
